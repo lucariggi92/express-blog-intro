@@ -32,3 +32,4 @@ const monumentiSanCataldo = [
   }
 ];
 
+export default monumentiSanCataldo;
