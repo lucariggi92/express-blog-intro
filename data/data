@@ -1,3 +1,4 @@
+
 const monumentiSanCataldo = [
   {
     titolo: "Chiesa Madre",
@@ -30,3 +31,4 @@ const monumentiSanCataldo = [
     tags: ["villa", "parco", "architettura", "liberty"]
   }
 ];
+
